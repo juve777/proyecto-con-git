@@ -1,0 +1,8 @@
+#Ignora node_modules en  cualquier nivel del proyecto node_modules
+#Ignora crpetas de compilación dist/ build/
+# Ignora archivos de entorno (seguridad) .env
+backend/node_modules/
+frontend/node_modules/
+codigo completo.txt
+README
+
